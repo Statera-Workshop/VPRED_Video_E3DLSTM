@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "vp_e3dlstm_model.pth",
+      "run": "vp_e3dlstm",
+      "sha256": "9f60acf69464dc13365debe1d16ac1c4d142618da145f9733ff7a5463dbe3234",
+      "mb": 4.7
+    }
+  ]
+}
